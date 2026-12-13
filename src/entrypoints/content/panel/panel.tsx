@@ -16,6 +16,7 @@ import {
 } from '../search-url';
 import { PostedWithin } from './posted-within';
 import { PanelActionsMenu } from './panel-actions-menu';
+import { ReviewPrompt } from './review-prompt';
 
 export function Panel() {
   const url = usePageStore((state) => state.url);
@@ -114,7 +115,8 @@ export function Panel() {
         <DescriptionHighlights />
       </div>
 
-      <div className="flex items-center justify-center gap-2 border-t px-4 py-3 text-xs text-muted-foreground">
+      {import.meta.env.CHROME && <ReviewPrompt />}
+      <div className="flex shrink-0 items-center justify-center gap-2 border-t px-4 py-3 text-xs text-muted-foreground">
         <a
           href="https://github.com/its-monotype/jobzap"
           target="_blank"

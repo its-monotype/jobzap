@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.4.0](https://github.com/its-monotype/jobzap/compare/jobzap-v1.3.4...jobzap-v1.4.0) (2026-12-13)
+
+
+### Features
+
+* add Chrome Web Store review prompt ([e825664](https://github.com/its-monotype/jobzap/commit/e825664ccf994a4c615f3724fcf3013f05ffbb62))
+
+
+### Bug Fixes
+
+* link to the Chrome Web Store reviews page ([73c506a](https://github.com/its-monotype/jobzap/commit/73c506a4f00b076972f7309411fba3ab613e0d4e))
+
 ## [1.3.4](https://github.com/its-monotype/jobzap/compare/jobzap-v1.3.3...jobzap-v1.3.4) (2026-09-10)
 
 

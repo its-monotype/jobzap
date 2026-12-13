@@ -1,7 +1,7 @@
 import { browser, storage } from '#imports';
 
 const REVIEW_STORE_URL =
-  'https://chromewebstore.google.com/detail/hbegbmijckoknpbcdmglobgegmeoinib/reviews/my-review';
+  'https://chromewebstore.google.com/detail/hbegbmijckoknpbcdmglobgegmeoinib/reviews';
 export const REVIEW_PROMPT_MESSAGE = 'REVIEW_PROMPT';
 
 type ReviewPromptAction = 'panel-opened' | 'snooze' | 'leave-review';

@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.0](https://github.com/its-monotype/jobzap/compare/jobzap-v1.4.0...jobzap-v1.5.0) (2026-12-18)
+
+
+### Features
+
+* register uninstall feedback URL ([d318c00](https://github.com/its-monotype/jobzap/commit/d318c00c77e218b4ce4746f134067bb2f42f7d4f))
+
 ## [1.4.0](https://github.com/its-monotype/jobzap/compare/jobzap-v1.3.4...jobzap-v1.4.0) (2026-12-13)
 
 

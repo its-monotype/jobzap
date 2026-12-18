@@ -11,6 +11,13 @@ export default defineBackground(() => {
 
   if (!import.meta.env.CHROME) return;
 
+  // Invite users to share optional feedback after uninstalling JobZap.
+  void browser.runtime
+    .setUninstallURL('https://jobzap.app/uninstall')
+    .catch((error: unknown) => {
+      console.error('JobZap uninstall feedback:', error);
+    });
+
   // All tabs share one object. Apply each update to the latest saved state.
   let pendingReviewUpdate = Promise.resolve<boolean | null>(null);
   browser.runtime.onMessage.addListener(
